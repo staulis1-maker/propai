@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+  <rect width="192" height="192" rx="40" fill="#111009"/>
+  <rect width="192" height="192" rx="40" fill="url(#g)" opacity="0.15"/>
+  <defs>
+    <radialGradient id="g" cx="80%" cy="20%" r="70%">
+      <stop offset="0%" stop-color="#B8956A"/>
+      <stop offset="100%" stop-color="#111009"/>
+    </radialGradient>
+  </defs>
+  <!-- House shape -->
+  <path d="M96 52 L136 82 L136 138 L112 138 L112 112 L80 112 L80 138 L56 138 L56 82 Z" fill="none" stroke="#B8956A" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <!-- Roof peak -->
+  <path d="M76 85 L96 52 L116 85" fill="none" stroke="#B8956A" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <!-- Alma dot -->
+  <circle cx="96" cy="152" r="5" fill="#B8956A" opacity="0.8"/>
+</svg>
